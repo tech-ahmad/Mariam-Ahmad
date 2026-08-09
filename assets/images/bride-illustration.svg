@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Illustrated portrait of the bride in a dupatta with traditional jewellery">
+  <defs>
+    <linearGradient id="bgBride" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123a2b"/>
+      <stop offset="100%" stop-color="#081c15"/>
+    </linearGradient>
+    <linearGradient id="goldLine2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0d78c"/>
+      <stop offset="100%" stop-color="#c9a86a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="300" height="400" fill="url(#bgBride)"/>
+
+  <!-- decorative arch -->
+  <path d="M40 400 V180 C40 90 105 30 150 30 C195 30 260 90 260 180 V400" fill="none" stroke="url(#goldLine2)" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- dupatta drape over shoulders -->
+  <path d="M55 400 C55 300 90 270 150 270 C210 270 245 300 245 400 Z" fill="#0f4a37" stroke="url(#goldLine2)" stroke-width="2"/>
+  <path d="M75 400 C78 330 100 300 130 292" fill="none" stroke="url(#goldLine2)" stroke-width="1.2" opacity="0.6"/>
+  <path d="M225 400 C222 330 200 300 170 292" fill="none" stroke="url(#goldLine2)" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- necklace -->
+  <path d="M120 300 Q150 320 180 300" fill="none" stroke="url(#goldLine2)" stroke-width="2"/>
+  <circle cx="150" cy="318" r="4.5" fill="url(#goldLine2)"/>
+  <path d="M146 318 L150 328 L154 318" fill="none" stroke="url(#goldLine2)" stroke-width="1.4"/>
+
+  <!-- neck -->
+  <rect x="138" y="252" width="24" height="40" rx="8" fill="#123a2b" stroke="url(#goldLine2)" stroke-width="1.2"/>
+
+  <!-- face -->
+  <ellipse cx="150" cy="212" rx="44" ry="52" fill="#16463490" stroke="url(#goldLine2)" stroke-width="1.6"/>
+
+  <!-- brows -->
+  <path d="M122 196 Q131 191 140 195" fill="none" stroke="url(#goldLine2)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M160 195 Q169 191 178 196" fill="none" stroke="url(#goldLine2)" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- eyes with a touch of kohl -->
+  <path d="M121 207 Q131 202 141 207" fill="none" stroke="#f6f1e6" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+  <path d="M159 207 Q169 202 179 207" fill="none" stroke="#f6f1e6" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+  <path d="M119 208 Q112 210 110 214" fill="none" stroke="url(#goldLine2)" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M181 208 Q188 210 190 214" fill="none" stroke="url(#goldLine2)" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- bindi -->
+  <circle cx="150" cy="188" r="3" fill="url(#goldLine2)"/>
+
+  <!-- nose -->
+  <path d="M150 208 L147 228 Q150 232 153 228" fill="none" stroke="url(#goldLine2)" stroke-width="1.3" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- smile -->
+  <path d="M133 242 Q150 250 167 242" fill="none" stroke="url(#goldLine2)" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- earrings (jhumka) -->
+  <circle cx="108" cy="228" r="3" fill="url(#goldLine2)"/>
+  <path d="M108 231 Q104 240 108 246 Q112 240 108 231 Z" fill="url(#goldLine2)" opacity="0.85"/>
+  <circle cx="192" cy="228" r="3" fill="url(#goldLine2)"/>
+  <path d="M192 231 Q188 240 192 246 Q196 240 192 231 Z" fill="url(#goldLine2)" opacity="0.85"/>
+
+  <!-- dupatta over head + maang tikka -->
+  <path d="M92 190 C86 130 112 96 150 94 C188 96 214 130 208 190
+           C208 190 198 168 190 172 C182 176 184 158 172 162
+           C162 165 164 152 150 156 C136 152 138 165 128 162
+           C116 158 118 176 110 172 C102 168 92 190 92 190 Z"
+        fill="#0f4a37" stroke="url(#goldLine2)" stroke-width="1.8"/>
+  <path d="M150 156 L150 100" fill="none" stroke="url(#goldLine2)" stroke-width="1.2" opacity="0.6"/>
+  <circle cx="150" cy="176" r="5" fill="url(#goldLine2)"/>
+  <path d="M150 168 L153 175 L160 176 L153 179 L150 186 L147 179 L140 176 L147 175 Z" fill="#fff3c9" opacity="0.9"/>
+  <path d="M150 156 Q146 148 150 140 Q154 148 150 156" fill="url(#goldLine2)"/>
+  <circle cx="150" cy="138" r="2.6" fill="#fff3c9"/>
+</svg>
